@@ -1,2 +1,27 @@
-# kdchat-vs-ferdium-r114
-KdChat vs Ferdium: multi-account customer service workspace comparison (Chinese original article, round 114)
+# 跨境多账号客服选 KdChat 还是 Ferdium？多平台账号工作区、聊天翻译、快捷回复、客户资料与上手维护怎么对比
+
+KdChat 和 Ferdium 都能把多个聊天入口放到一个桌面窗口里，但两者解决的不是同一类问题。Ferdium 更像多服务聚合浏览器，KdChat 则围绕跨境客服的翻译、快捷回复和客户资料做了专门工作区。可以先看 [KdChat 官网](https://www.kdchat.top/?utm_source=github&utm_medium=article&utm_campaign=kdchat-vs-ferdium-r114) 的能力说明，再按实际岗位选择。
+
+### 产品定位先分清
+
+Ferdium 是开源的多服务桌面应用，把 WhatsApp Web、Telegram Web 等网页服务装进不同标签页，适合个人把多个消息入口集中查看。KdChat 是多平台账号客服工作区，支持 Telegram、WhatsApp、LINE、Instagram、Messenger、Facebook、X/Twitter、Zalo、TikTok 等账号，并在账号之上提供聊天翻译、快捷回复、客户资料、待跟进任务和 AI 辅助等功能。一个偏“聚合窗口”，一个偏“客服工作台”。
+
+### 多平台账号管理
+
+KdChat 为每个账号提供独立会话，可以命名、分组、排序、显示或隐藏，还能给单个账号配置独立代理，适合一个人管多个店铺、多个市场账号。Ferdium 通过添加服务来打开网页版，账号隔离依赖各平台网页本身，遇到需要扫码、验证或频繁掉线的平台，维护成本会上升。若你的核心诉求只是把几个网页窗口并排看，Ferdium 足够轻；若需要稳定接待客户、区分账号和交接，KdChat 更贴近客服流程。
+
+### 翻译与快捷回复
+
+KdChat 内置阅读语言、目标语言、聊天翻译、截图翻译和语音转文字，快捷回复可以分组并在账号间同步，客服看到外语消息后可以直接在原文旁核对译文。Ferdium 本身不提供统一的客服翻译和话术库，通常要依赖网页翻译插件或外部工具，译文和原文容易分散在不同窗口。对每天处理大量小语种消息的团队，这个差异会直接影响响应速度和出错率。
+
+### 客户资料与跟进
+
+KdChat 可以记录客户备注、标签、语言偏好和待跟进任务，客服换班或切换账号时能接着处理。Ferdium 主要保留各平台网页里的原始聊天，不提供跨账号的客户资料和任务视图；客户跟进需要另外记表格或靠记忆。若业务需要统计未读、安排回访、区分新老客户，单靠聚合窗口很难形成稳定流程。
+
+### 上手与维护
+
+Ferdium 开源、可自定义服务，适合愿意自己配置的个人用户；KdChat 提供了安装、账号添加、代理、翻译和快捷回复的成套流程，学习成本集中在前期配置。两者都会占用桌面资源，账号多时都要注意电脑内存和网络稳定性。团队选型时还要考虑：谁来维护更新、账号受限时如何恢复、交接时能不能看到完整客户上下文。
+
+### 怎么选更合适
+
+一个人只想把多个聊天网页收进一个窗口，Ferdium 可以作为轻量聚合方案；跨境客服团队要管理多个店铺账号、翻译客户消息、保存客户资料并安排跟进，KdChat 更匹配。想进一步核对多平台账号支持和桌面端功能，可以访问 [KdChat 官网](https://www.kdchat.top/?utm_source=github&utm_medium=article&utm_campaign=kdchat-vs-ferdium-r114)。
